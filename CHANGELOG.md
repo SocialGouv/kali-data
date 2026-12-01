@@ -1,3 +1,10 @@
+# [3.535.0](https://github.com/SocialGouv/kali-data/compare/v3.534.0...v3.535.0) (2026-12-01)
+
+
+### Features
+
+* **data:** 20261201_0149 update ([0fd01d6](https://github.com/SocialGouv/kali-data/commit/0fd01d6e074e409212bcec7661fa23e7fee7c79e))
+
 # [3.534.0](https://github.com/SocialGouv/kali-data/compare/v3.533.0...v3.534.0) (2026-11-28)
 
 
